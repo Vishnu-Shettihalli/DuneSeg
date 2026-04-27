@@ -1,0 +1,9 @@
+{
+  "name": "DuneSeg",
+  "description": "Desert terrain semantic segmentation using DeepLabV3+ with ResNet-50 backbone. Features real-time CPU inference, React frontend, and Flask backend.",
+  "majorCapabilities": [
+    "Image Segmentation",
+    "Data Visualization",
+    "ML Inference"
+  ]
+}
